@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "pnpx servor src/ index.html 1234 --reload"
+    "dev": "pnpx servor src/ index.html 1234 --reload",
+    "deploy": "gh-pages -d src"
   },
   "keywords": [],
   "author": "",
